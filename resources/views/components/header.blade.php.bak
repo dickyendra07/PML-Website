@@ -1,0 +1,184 @@
+<header class="sticky top-0 z-50 border-b border-black/5 bg-white/90 backdrop-blur-xl">
+    <div class="pml-container flex h-20 items-center justify-between">
+        <a href="/" class="flex items-center gap-3" aria-label="Pharma Metric Labs Home">
+            <img
+                src="/images/LOGO-PML.png"
+                alt="Pharma Metric Labs"
+                class="header-logo h-12 w-auto md:h-14"
+            >
+        </a>
+
+        <nav class="hidden items-center gap-1 text-sm font-bold text-black/70 lg:flex">
+            <a href="/" class="header-link inline-flex rounded-full px-4 py-3">
+                Home
+            </a>
+
+            <div class="group relative">
+                <a href="#about" class="header-link inline-flex rounded-full px-4 py-3">
+                    About Us
+                </a>
+
+                <div class="header-dropdown invisible absolute left-0 top-full z-50 mt-3 w-72 opacity-0 group-hover:visible group-hover:opacity-100">
+                    <div class="rounded-[24px] border border-black/5 bg-white p-3 shadow-2xl">
+                        <div class="grid gap-1">
+                            <a href="#about" class="header-dropdown-link rounded-2xl px-4 py-3 font-semibold text-black/65 transition hover:bg-pml-green-soft hover:text-pml-green">Our Experts and Team</a>
+                            <a href="#about" class="header-dropdown-link rounded-2xl px-4 py-3 font-semibold text-black/65 transition hover:bg-pml-green-soft hover:text-pml-green">Our Clients</a>
+                            <a href="#about" class="header-dropdown-link rounded-2xl px-4 py-3 font-semibold text-black/65 transition hover:bg-pml-green-soft hover:text-pml-green">Careers</a>
+                            <a href="#about" class="header-dropdown-link rounded-2xl px-4 py-3 font-semibold text-black/65 transition hover:bg-pml-green-soft hover:text-pml-green">Company Profile</a>
+                            <a href="#about" class="header-dropdown-link rounded-2xl px-4 py-3 font-semibold text-black/65 transition hover:bg-pml-green-soft hover:text-pml-green">Catalogue</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="group relative">
+                <a href="#services" class="header-link inline-flex rounded-full px-4 py-3">
+                    Services
+                </a>
+
+                <div class="header-dropdown invisible absolute left-0 top-full z-50 mt-3 w-80 opacity-0 group-hover:visible group-hover:opacity-100">
+                    <div class="rounded-[24px] border border-black/5 bg-white p-3 shadow-2xl">
+                        <div class="grid gap-1">
+                            <a href="#services" class="header-dropdown-link rounded-2xl px-4 py-3 font-semibold text-black/65 transition hover:bg-pml-green-soft hover:text-pml-green">BA/BE Studies</a>
+                            <a href="#services" class="header-dropdown-link rounded-2xl px-4 py-3 font-semibold text-black/65 transition hover:bg-pml-green-soft hover:text-pml-green">Clinical Trials</a>
+                            <a href="#services" class="header-dropdown-link rounded-2xl px-4 py-3 font-semibold text-black/65 transition hover:bg-pml-green-soft hover:text-pml-green">Contract Analysis</a>
+                            <a href="#services" class="header-dropdown-link rounded-2xl px-4 py-3 font-semibold text-black/65 transition hover:bg-pml-green-soft hover:text-pml-green">Regulatory Consultation</a>
+                            <a href="#services" class="header-dropdown-link rounded-2xl px-4 py-3 font-semibold text-black/65 transition hover:bg-pml-green-soft hover:text-pml-green">Other Services</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="group relative">
+                <a href="#facilities" class="header-link inline-flex rounded-full px-4 py-3">
+                    Facilities
+                </a>
+
+                <div class="header-dropdown invisible absolute left-0 top-full z-50 mt-3 w-80 opacity-0 group-hover:visible group-hover:opacity-100">
+                    <div class="rounded-[24px] border border-black/5 bg-white p-3 shadow-2xl">
+                        <div class="grid gap-1">
+                            <a href="#facilities" class="header-dropdown-link rounded-2xl px-4 py-3 font-semibold text-black/65 transition hover:bg-pml-green-soft hover:text-pml-green">Facilities</a>
+                            <a href="#facilities" class="header-dropdown-link rounded-2xl px-4 py-3 font-semibold text-black/65 transition hover:bg-pml-green-soft hover:text-pml-green">VR Gallery</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <a href="#contact" class="header-link inline-flex rounded-full px-4 py-3">
+                Contact
+            </a>
+
+            <div class="group relative">
+                <a href="#resources" class="header-link inline-flex rounded-full px-4 py-3">
+                    Insight
+                </a>
+
+                <div class="header-dropdown invisible absolute right-0 top-full z-50 mt-3 w-72 opacity-0 group-hover:visible group-hover:opacity-100">
+                    <div class="rounded-[24px] border border-black/5 bg-white p-3 shadow-2xl">
+                        <div class="grid gap-1">
+                            <a href="#resources" class="header-dropdown-link rounded-2xl px-4 py-3 font-semibold text-black/65 transition hover:bg-pml-green-soft hover:text-pml-green">News</a>
+                            <a href="#resources" class="header-dropdown-link rounded-2xl px-4 py-3 font-semibold text-black/65 transition hover:bg-pml-green-soft hover:text-pml-green">Articles</a>
+                            <a href="#resources" class="header-dropdown-link rounded-2xl px-4 py-3 font-semibold text-black/65 transition hover:bg-pml-green-soft hover:text-pml-green">Events</a>
+                            <a href="#resources" class="header-dropdown-link rounded-2xl px-4 py-3 font-semibold text-black/65 transition hover:bg-pml-green-soft hover:text-pml-green">Publications</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <a href="#contact" class="btn-pml-outline hidden rounded-full border border-pml-green px-5 py-2.5 text-sm font-black text-pml-green xl:inline-flex">
+            Request Proposal
+        </a>
+
+        <button
+            type="button"
+            class="js-mobile-menu-open flex h-11 w-11 items-center justify-center rounded-full border border-black/10 bg-white lg:hidden"
+            aria-label="Open mobile menu"
+        >
+            <span class="space-y-1.5">
+                <span class="block h-0.5 w-5 bg-black"></span>
+                <span class="block h-0.5 w-5 bg-black"></span>
+                <span class="block h-0.5 w-5 bg-black"></span>
+            </span>
+        </button>
+    </div>
+</header>
+
+<div class="js-mobile-menu pointer-events-none fixed inset-0 z-[80] opacity-0 transition duration-300 lg:hidden">
+        <div class="js-mobile-menu-overlay absolute inset-0 bg-black/30 backdrop-blur-sm"></div>
+
+        <aside class="js-mobile-menu-panel absolute right-0 top-0 h-full w-[min(88vw,390px)] translate-x-full overflow-y-auto bg-white p-6 shadow-2xl transition duration-300">
+            <div class="flex items-center justify-between">
+                <img src="/images/LOGO-PML.png" alt="Pharma Metric Labs" class="h-12 w-auto">
+
+                <button
+                    type="button"
+                    class="js-mobile-menu-close flex h-11 w-11 items-center justify-center rounded-full border border-black/10"
+                    aria-label="Close mobile menu"
+                >
+                    ✕
+                </button>
+            </div>
+
+            <nav class="mt-8 grid gap-3">
+                <a href="/" class="mobile-nav-link rounded-2xl bg-pml-green-soft px-5 py-4 text-base font-black text-pml-green">
+                    Home
+                </a>
+
+                <details class="rounded-2xl border border-black/5 bg-white p-1 shadow-sm">
+                    <summary class="cursor-pointer list-none rounded-xl px-4 py-4 text-base font-black text-black">
+                        About Us
+                    </summary>
+                    <div class="grid gap-1 px-2 pb-3">
+                        <a href="#about" class="mobile-nav-link rounded-xl px-4 py-3 text-sm font-semibold text-black/60">Our Experts and Team</a>
+                        <a href="#about" class="mobile-nav-link rounded-xl px-4 py-3 text-sm font-semibold text-black/60">Our Clients</a>
+                        <a href="#about" class="mobile-nav-link rounded-xl px-4 py-3 text-sm font-semibold text-black/60">Careers</a>
+                        <a href="#about" class="mobile-nav-link rounded-xl px-4 py-3 text-sm font-semibold text-black/60">Company Profile</a>
+                        <a href="#about" class="mobile-nav-link rounded-xl px-4 py-3 text-sm font-semibold text-black/60">Catalogue</a>
+                    </div>
+                </details>
+
+                <details class="rounded-2xl border border-black/5 bg-white p-1 shadow-sm" open>
+                    <summary class="cursor-pointer list-none rounded-xl px-4 py-4 text-base font-black text-black">
+                        Services
+                    </summary>
+                    <div class="grid gap-1 px-2 pb-3">
+                        <a href="#services" class="mobile-nav-link rounded-xl px-4 py-3 text-sm font-semibold text-black/60">BA/BE Studies</a>
+                        <a href="#services" class="mobile-nav-link rounded-xl px-4 py-3 text-sm font-semibold text-black/60">Clinical Trials</a>
+                        <a href="#services" class="mobile-nav-link rounded-xl px-4 py-3 text-sm font-semibold text-black/60">Contract Analysis</a>
+                        <a href="#services" class="mobile-nav-link rounded-xl px-4 py-3 text-sm font-semibold text-black/60">Regulatory Consultation</a>
+                    </div>
+                </details>
+
+                <details class="rounded-2xl border border-black/5 bg-white p-1 shadow-sm">
+                    <summary class="cursor-pointer list-none rounded-xl px-4 py-4 text-base font-black text-black">
+                        Facilities
+                    </summary>
+                    <div class="grid gap-1 px-2 pb-3">
+                        <a href="#facilities" class="mobile-nav-link rounded-xl px-4 py-3 text-sm font-semibold text-black/60">Facilities</a>
+                        <a href="#facilities" class="mobile-nav-link rounded-xl px-4 py-3 text-sm font-semibold text-black/60">VR Gallery</a>
+                    </div>
+                </details>
+
+                <a href="#contact" class="mobile-nav-link rounded-2xl border border-black/5 bg-white px-5 py-4 text-base font-black text-black shadow-sm">
+                    Contact
+                </a>
+
+                <details class="rounded-2xl border border-black/5 bg-white p-1 shadow-sm">
+                    <summary class="cursor-pointer list-none rounded-xl px-4 py-4 text-base font-black text-black">
+                        Insight
+                    </summary>
+                    <div class="grid gap-1 px-2 pb-3">
+                        <a href="#resources" class="mobile-nav-link rounded-xl px-4 py-3 text-sm font-semibold text-black/60">News</a>
+                        <a href="#resources" class="mobile-nav-link rounded-xl px-4 py-3 text-sm font-semibold text-black/60">Articles</a>
+                        <a href="#resources" class="mobile-nav-link rounded-xl px-4 py-3 text-sm font-semibold text-black/60">Events</a>
+                        <a href="#resources" class="mobile-nav-link rounded-xl px-4 py-3 text-sm font-semibold text-black/60">Publications</a>
+                    </div>
+                </details>
+
+                <a href="#contact" class="mobile-nav-link btn-pml-primary mt-4 inline-flex items-center justify-center rounded-full bg-pml-green px-6 py-4 text-sm font-black text-white">
+                    Request Proposal
+                </a>
+            </nav>
+        </aside>
+    </div>

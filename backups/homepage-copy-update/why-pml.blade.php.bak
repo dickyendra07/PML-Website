@@ -1,0 +1,101 @@
+<section id="about" class="reveal-section bg-white pt-32 pb-28 md:pt-40 md:pb-36">
+    <div class="pml-container grid gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:items-center">
+        <div>
+            <p class="text-sm font-extrabold uppercase tracking-[0.18em] text-pml-green">
+                Why PML
+            </p>
+
+            <h2 class="mt-4 text-3xl font-black leading-tight text-black md:text-5xl">
+                Built for Precision, Compliance, and Collaboration
+            </h2>
+
+            <p class="mt-6 text-base leading-7 text-black/65">
+                PML combines scientific discipline, regulatory awareness, and collaborative project support
+                to help sponsors move from study planning to reliable documentation.
+            </p>
+
+            <div class="mt-8 rounded-[32px] bg-pml-green p-8 text-white shadow-[0_24px_70px_rgba(3,145,71,0.18)]">
+                <p class="text-2xl font-black leading-tight">
+                    Innovation, powered by scientific excellence.
+                </p>
+
+                <p class="mt-4 text-sm leading-6 text-white/75">
+                    The brand essence behind Pharma Metric Labs' renewed identity and digital direction.
+                </p>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-4 md:gap-5">
+            @php
+                $items = [
+                    [
+                        'title' => 'Credible scientific track record',
+                        'text' => 'Backed by experience, compliance, and accepted reports across regulatory contexts.',
+                        'icon' => 'record',
+                    ],
+                    [
+                        'title' => 'Rigorous quality standards',
+                        'text' => 'Processes are designed to support reliable outcomes and accountable documentation.',
+                        'icon' => 'quality',
+                    ],
+                    [
+                        'title' => 'Collaborative project support',
+                        'text' => 'Teams work closely with sponsors to understand needs, timelines, and study goals.',
+                        'icon' => 'collaboration',
+                    ],
+                    [
+                        'title' => 'Indonesia-based, globally connected',
+                        'text' => 'Strong local understanding with experience serving domestic and international sponsors.',
+                        'icon' => 'global',
+                    ],
+                ];
+            @endphp
+
+            @foreach ($items as $index => $item)
+                <article style="--reveal-delay: {{ $index * 90 }}ms" class="reveal-item group rounded-[22px] border border-black/5 bg-white p-4 shadow-sm transition hover:-translate-y-1 hover:shadow-xl md:rounded-[28px] md:p-6">
+                    <div class="mb-4 flex h-10 w-10 items-center justify-center rounded-2xl bg-pml-green-soft text-pml-green transition group-hover:bg-pml-green group-hover:text-white md:mb-5 md:h-12 md:w-12">
+                        @if ($item['icon'] === 'record')
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M12 15.5C15.3 15.5 18 12.8 18 9.5C18 6.2 15.3 3.5 12 3.5C8.7 3.5 6 6.2 6 9.5C6 12.8 8.7 15.5 12 15.5Z" stroke="currentColor" stroke-width="2"/>
+                                <path d="M9.5 10L11.2 11.7L14.8 8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M8.5 14.5L7.5 21L12 18.8L16.5 21L15.5 14.5" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                            </svg>
+                        @elseif ($item['icon'] === 'quality')
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M12 3L19 6V11C19 15.8 16 19.2 12 21C8 19.2 5 15.8 5 11V6L12 3Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                                <path d="M9 12L11 14L15.5 9.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        @elseif ($item['icon'] === 'collaboration')
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M8 11C10.2 11 12 9.2 12 7C12 4.8 10.2 3 8 3C5.8 3 4 4.8 4 7C4 9.2 5.8 11 8 11Z" stroke="currentColor" stroke-width="2"/>
+                                <path d="M16 12C18.2 12 20 10.2 20 8C20 5.8 18.2 4 16 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                <path d="M3 21C3.8 17.8 5.6 16 8 16C10.4 16 12.2 17.8 13 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                <path d="M14.5 17C16.8 17.3 18.4 18.7 19 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        @else
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M12 21C16.4 21 20 17.4 20 13C20 8.6 16.4 5 12 5C7.6 5 4 8.6 4 13C4 17.4 7.6 21 12 21Z" stroke="currentColor" stroke-width="2"/>
+                                <path d="M4 13H20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                <path d="M12 5C14 7.2 15 9.8 15 13C15 16.2 14 18.8 12 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                <path d="M12 5C10 7.2 9 9.8 9 13C9 16.2 10 18.8 12 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                <path d="M17.5 6.5L20 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                <path d="M20 4V8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                <path d="M20 4H16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        @endif
+                    </div>
+
+                    <h3 class="text-sm font-black leading-tight text-black md:text-lg">
+                        {{ $item['title'] }}
+                    </h3>
+
+                    <p class="mt-2 text-xs leading-5 text-black/60 md:mt-3 md:text-sm md:leading-6">
+                        {{ $item['text'] }}
+                    </p>
+                </article>
+            @endforeach
+        </div>
+    </div>
+
+    <div class="why-facilities-spacer h-16 md:h-24" aria-hidden="true"></div>
+</section>
