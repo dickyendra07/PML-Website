@@ -10,10 +10,10 @@
         @include('sections.home.services')
         @include('sections.home.why-pml')
         @include('sections.home.facilities')
-        @include('sections.home.final-cta')
         @include('sections.home.testimonials')
         @include('sections.home.faq')
         @include('sections.home.resources')
+        @include('sections.home.final-cta')
     </main>
 
     @include('components.footer')

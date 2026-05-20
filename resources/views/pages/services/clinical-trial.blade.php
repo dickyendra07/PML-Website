@@ -193,12 +193,12 @@
             </div>
 
             <div class="absolute inset-0 bg-black/62" aria-hidden="true"></div>
-            <div class="absolute inset-0 bg-gradient-to-l from-black/92 via-black/62 to-black/20" aria-hidden="true"></div>
+            <div class="absolute inset-0 bg-gradient-to-r from-black/92 via-black/62 to-black/20" aria-hidden="true"></div>
             <div class="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-black/10" aria-hidden="true"></div>
             <div class="pml-hex-pattern-light absolute inset-0 opacity-[0.08]" aria-hidden="true"></div>
 
-            <div class="pml-container relative flex min-h-[calc(100vh-80px)] flex-col items-end justify-center py-16 md:py-24">
-                <nav class="mb-10 flex flex-wrap items-center justify-end gap-2 text-sm font-bold text-white/60" aria-label="Breadcrumb">
+            <div class="pml-container relative flex min-h-[calc(100vh-80px)] flex-col items-start justify-center py-16 md:py-24">
+                <nav class="mb-10 flex flex-wrap items-center gap-2 text-sm font-bold text-white/60" aria-label="Breadcrumb">
                     <a href="/" class="transition hover:text-white">Home</a>
                     <span aria-hidden="true">/</span>
                     <a href="/#services" class="transition hover:text-white">Services</a>
@@ -206,7 +206,7 @@
                     <span class="text-white">Clinical Trial Services</span>
                 </nav>
 
-                <div class="max-w-4xl text-right">
+                <div class="max-w-4xl">
                     <p class="ml-auto inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-4 py-2 text-xs font-extrabold uppercase tracking-[0.16em] text-white shadow-sm backdrop-blur">
                         <span class="h-2 w-2 rounded-full bg-pml-green"></span>
                         Clinical Trial Services
@@ -216,7 +216,7 @@
                         End-to-end clinical trial support with local expertise
                     </h1>
 
-                    <p class="ml-auto mt-6 max-w-2xl text-base leading-8 text-white/75 md:text-lg">
+                    <p class="mt-6 max-w-2xl text-base leading-8 text-white/75 md:text-lg">
                         PML supports sponsors with clinical research services across study planning,
                         regulatory coordination, site management, monitoring, data management, and
                         medical writing.
@@ -405,7 +405,7 @@
 
         <section class="bg-white py-20 md:py-28">
             <div class="pml-container">
-                <div class="mx-auto max-w-4xl text-center">
+                <div class="max-w-4xl">
                     <p class="text-sm font-extrabold uppercase tracking-[0.18em] text-pml-green">
                         Target Client
                     </p>
@@ -528,7 +528,7 @@
                     </p>
                 </div>
 
-                <div class="mx-auto mt-10 flex max-w-5xl flex-wrap justify-center gap-3">
+                <div class="mx-auto mt-10 flex max-w-5xl flex-wrap gap-3">
                     @foreach ($therapeuticAreas as $area)
                         <span class="rounded-full border border-pml-green/15 bg-pml-green-soft px-5 py-2.5 text-sm font-extrabold text-pml-green">
                             {{ $area }}
@@ -658,6 +658,8 @@
             </div>
         </section>
 
+        @include('components.services.other-services', ['current' => 'clinical-trial'])
+
         <section class="bg-white pb-24 md:pb-32">
             <div class="pml-container">
                 <div class="relative overflow-hidden rounded-[36px] bg-black px-8 py-16 text-center text-white shadow-[0_28px_90px_rgba(0,0,0,0.18)] md:px-14 md:py-20">
@@ -694,7 +696,7 @@
                             the right service scope, required information, and next steps.
                         </p>
 
-                        <div class="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
+                        <div class="mt-8 flex flex-col gap-3 sm:flex-row">
                             <a
                                 href="#request-proposal"
                                 data-proposal-modal
@@ -714,7 +716,6 @@
                 </div>
             </div>
         </section>
-        @include('components.services.other-services', ['current' => 'clinical-trial'])
 
     </main>
 

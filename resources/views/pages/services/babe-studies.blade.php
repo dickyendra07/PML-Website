@@ -465,6 +465,8 @@
             </div>
         </section>
 
+        @include('components.services.other-services', ['current' => 'babe'])
+
         <section class="bg-white pb-24 md:pb-32">
             @php
                 $ctaImage = file_exists(public_path('images/pml/cta-lab-bg.png'))
@@ -509,7 +511,7 @@
                             service scope, required information, and next steps.
                         </p>
 
-                        <div class="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
+                        <div class="mt-8 flex flex-col gap-3 sm:flex-row">
                             <a
                                 href="#request-proposal"
                                 data-proposal-modal
@@ -529,7 +531,6 @@
                 </div>
             </div>
         </section>
-        @include('components.services.other-services', ['current' => 'babe'])
 
     </main>
     @include('components.footer')

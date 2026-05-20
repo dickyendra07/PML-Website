@@ -383,7 +383,7 @@
 
         <section class="bg-white py-20 md:py-28">
             <div class="pml-container">
-                <div class="mx-auto max-w-4xl text-center">
+                <div class="max-w-4xl">
                     <p class="text-sm font-extrabold uppercase tracking-[0.18em] text-pml-green">
                         Target Client
                     </p>
@@ -592,6 +592,8 @@
             </div>
         </section>
 
+        @include('components.services.other-services', ['current' => 'contract-analysis'])
+
         <section class="bg-white pb-24 md:pb-32">
             <div class="pml-container">
                 <div class="relative overflow-hidden rounded-[36px] bg-black px-8 py-16 text-center text-white shadow-[0_28px_90px_rgba(0,0,0,0.18)] md:px-14 md:py-20">
@@ -628,7 +630,7 @@
                             the right service scope, required information, and next steps.
                         </p>
 
-                        <div class="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
+                        <div class="mt-8 flex flex-col gap-3 sm:flex-row">
                             <a
                                 href="#request-proposal"
                                 data-proposal-modal
@@ -648,7 +650,6 @@
                 </div>
             </div>
         </section>
-        @include('components.services.other-services', ['current' => 'contract-analysis'])
 
     </main>
 

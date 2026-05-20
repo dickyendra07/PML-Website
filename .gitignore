@@ -24,3 +24,6 @@ _ide_helper.php
 Homestead.json
 Homestead.yaml
 Thumbs.db
+
+backups/client-feedback-fix-hard-replace/
+backups/client-feedback-round-1/

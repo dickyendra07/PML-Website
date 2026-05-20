@@ -186,8 +186,8 @@
             <div class="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-black/10" aria-hidden="true"></div>
             <div class="pml-hex-pattern-light absolute inset-0 opacity-[0.08]" aria-hidden="true"></div>
 
-            <div class="pml-container relative flex min-h-[calc(100vh-80px)] flex-col items-end justify-center py-16 md:py-24">
-                <nav class="mb-10 flex flex-wrap items-center justify-end gap-2 text-sm font-bold text-white/60" aria-label="Breadcrumb">
+            <div class="pml-container relative flex min-h-[calc(100vh-80px)] flex-col items-start justify-center py-16 md:py-24">
+                <nav class="mb-10 flex flex-wrap items-center gap-2 text-sm font-bold text-white/60" aria-label="Breadcrumb">
                     <a href="/" class="transition hover:text-white">Home</a>
                     <span aria-hidden="true">/</span>
                     <a href="/#services" class="transition hover:text-white">Services</a>
@@ -195,7 +195,7 @@
                     <span class="text-white">Regulatory Consultation</span>
                 </nav>
 
-                <div class="max-w-4xl text-right">
+                <div class="max-w-4xl">
                     <p class="ml-auto inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-4 py-2 text-xs font-extrabold uppercase tracking-[0.16em] text-white shadow-sm backdrop-blur">
                         <span class="h-2 w-2 rounded-full bg-pml-green"></span>
                         Regulatory Consultation
@@ -205,7 +205,7 @@
                         Regulatory affairs support for BPOM registration and compliance
                     </h1>
 
-                    <p class="ml-auto mt-6 max-w-2xl text-base leading-8 text-white/75 md:text-lg">
+                    <p class="mt-6 max-w-2xl text-base leading-8 text-white/75 md:text-lg">
                         PML supports pharmaceutical, biologics, advanced therapy, traditional and quasi-drug,
                         and medical device registration through practical regulatory strategy,
                         documentation review, and BPOM-focused compliance guidance.
@@ -393,7 +393,7 @@
 
         <section class="bg-white py-20 md:py-28">
             <div class="pml-container">
-                <div class="mx-auto max-w-4xl text-center">
+                <div class="max-w-4xl">
                     <p class="text-sm font-extrabold uppercase tracking-[0.18em] text-pml-green">
                         Target Client
                     </p>
@@ -616,6 +616,8 @@
             </div>
         </section>
 
+        @include('components.services.other-services', ['current' => 'regulatory-consultation'])
+
         <section class="bg-white pb-24 md:pb-32">
             <div class="pml-container">
                 <div class="relative overflow-hidden rounded-[36px] bg-black px-8 py-16 text-center text-white shadow-[0_28px_90px_rgba(0,0,0,0.18)] md:px-14 md:py-20">
@@ -652,7 +654,7 @@
                             questions with our team and we will help identify the right regulatory next steps.
                         </p>
 
-                        <div class="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
+                        <div class="mt-8 flex flex-col gap-3 sm:flex-row">
                             <a
                                 href="#request-proposal"
                                 data-proposal-modal
@@ -672,7 +674,6 @@
                 </div>
             </div>
         </section>
-        @include('components.services.other-services', ['current' => 'regulatory-consultation'])
 
     </main>
 

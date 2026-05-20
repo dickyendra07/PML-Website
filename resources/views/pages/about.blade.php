@@ -502,6 +502,8 @@
             </div>
         </section>
 
+        @include('components.services.other-services', ['current' => null, 'variant' => 'four'])
+
         <section class="bg-white pb-24 pt-20 md:pb-32 md:pt-28">
             <div class="pml-container">
                 <div class="relative overflow-hidden rounded-[36px] bg-black px-8 py-16 text-center text-white shadow-[0_28px_90px_rgba(0,0,0,0.18)] md:px-14 md:py-20">
@@ -558,7 +560,6 @@
                 </div>
             </div>
         </section>
-        @include('components.services.other-services', ['current' => null, 'variant' => 'four'])
 
     </main>
 
